@@ -1,5 +1,5 @@
 
-# 🛡️ AI Fraud Detection Lab
+# AI Fraud Detection Lab
 
 An interactive AI-powered fraud detection application built with
 Streamlit for educational demonstrations and AI for Finance workshops. It explores fraud classification, anomaly detection, transaction risk
