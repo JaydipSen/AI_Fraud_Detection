@@ -2,11 +2,8 @@
 # 🛡️ AI Fraud Detection Lab
 
 An interactive AI-powered fraud detection application built with
-Streamlit for educational demonstrations and AI for Finance workshops.
-
-Explore fraud classification, anomaly detection, transaction risk
-scoring, class imbalance, explainable AI, model performance,
-classification thresholds, and the financial cost of fraud detection errors.
+Streamlit for educational demonstrations and AI for Finance workshops. It explores fraud classification, anomaly detection, transaction risk
+scoring, class imbalance, explainable AI, model performance, classification thresholds, and the financial cost of fraud detection errors.
 
 ## Features
 
